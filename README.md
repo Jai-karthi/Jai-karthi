@@ -109,5 +109,6 @@
 <br clear="both">
 
 <img src="https://raw.githubusercontent.com/Jai-karthi/Jai-karthi/output/snake.svg" alt="Snake animation" />
+<img src="https://algora.io/og/user/Jai-karthi" />
 
 ###
